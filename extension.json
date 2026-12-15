@@ -8,7 +8,7 @@
 		"04fromLF"
 	],
 	"url": "https://github.com/leukeen/mediawiki-extensions-lfcwikiMessages",
-	"description": "晽方手册 Wiki 站点本地化文案",
+	"description": "为晽方手册 Wiki 项目添加统一的系统消息",
 	"license-name": "GPL-2.0-or-later",
 	"type": "other",
 	"requires": {

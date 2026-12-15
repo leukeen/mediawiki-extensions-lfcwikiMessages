@@ -1,192 +1,29 @@
 {
-	"name": "WikimediaMessages",
+	"name": "lfcwikiMessages",
 	"author": [
 		"Tim Starling",
 		"Siebrand Mazeland",
 		"James D. Forrester",
-		"Multichill"
+		"Multichill",
+		"04fromLF"
 	],
-	"url": "https://www.mediawiki.org/wiki/Extension:WikimediaMessages",
-	"descriptionmsg": "wikimediamessages-desc",
+	"url": "https://github.com/leukeen/mediawiki-extensions-lfcwikiMessages",
+	"description": "晽方手册 Wiki 站点本地化文案",
 	"license-name": "GPL-2.0-or-later",
 	"type": "other",
 	"requires": {
 		"MediaWiki": ">= 1.47.0"
 	},
 	"MessagesDirs": {
-		"WikimediaMessages": [
-			"i18n/contactpage",
-			"i18n/wikimedia",
-			"i18n/wikimediainterwikisearchresults",
-			"i18n/temporary",
-			"i18n/wikimediaoverrides",
-			"i18n/wikimediaoverridesnotranslate",
-			"i18n/wikimediaprojectnames",
+		"lfcwikiMessages": [
 			"i18n/licensetexts",
-			"i18n/cclicensetexts",
-			"i18n/codeofconduct",
-			"i18n/undeployedplaceholders",
-			"i18n/commonstrings"
+			"i18n/cclicensetexts"
 		]
 	},
-	"AutoloadNamespaces": {
-		"MediaWiki\\Extension\\WikimediaMessages\\": "includes/"
-	},
-	"ResourceModules": {
-		"ext.wikimediamessages.styles": {
-			"localBasePath": "modules/ext.wikimediamessages.styles",
-			"remoteExtPath": "WikimediaMessages/modules/ext.wikimediamessages.styles",
-			"class": "MediaWiki\\Extension\\WikimediaMessages\\SiteAdminHelperModule"
-		},
-		"ext.wikimediamessages.contactpage": {
-			"localBasePath": "modules",
-			"remoteExtPath": "WikimediaMessages/modules",
-			"styles": "contactpage.less"
-		}
-	},
-	"callback": "MediaWiki\\Extension\\WikimediaMessages\\Hooks::onRegistration",
-	"HookHandlers": {
-		"WikimediaMessagesHooks": {
-			"class": "MediaWiki\\Extension\\WikimediaMessages\\Hooks",
-			"factory": "MediaWiki\\Extension\\WikimediaMessages\\Hooks::factory",
-			"services": [
-				"LinkRenderer",
-				"MainConfig",
-				"PermissionManager",
-				"UserOptionsLookup"
-			],
-			"optional_services": [
-				"MobileFrontend.Context"
-			]
-		},
-		"WikimediaMessagesCampaignEventsHooks": {
-			"class": "MediaWiki\\Extension\\WikimediaMessages\\WikimediaMessagesCampaignEventsHooks"
-		}
-	},
-	"DefaultUserOptions": {
-		"echo-subscriptions-web-boardelection": true,
-		"echo-subscriptions-email-boardelection": true,
-		"echo-subscriptions-web-2fa-warning": true,
-		"echo-subscriptions-email-2fa-warning": false
-	},
-	"Hooks": {
-		"OutputPageBeforeHTML": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"MessageCacheFetchOverrides": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"SkinCopyrightFooterMessage": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"EditPageCopyrightWarning": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"DiscussionToolsTermsOfUseMessages": "MediaWiki\\Extension\\WikimediaMessages\\Hooks::onDiscussionToolsTermsOfUseMessages",
-		"FlowTermsOfUseMessages": "MediaWiki\\Extension\\WikimediaMessages\\Hooks::onFlowTermsOfUseMessages",
-		"SkinAddFooterLinks": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"TorBlockBlockedMsg": "MediaWiki\\Extension\\WikimediaMessages\\Hooks::onTorBlockBlockedMsg",
-		"UploadForm:initial": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"ResourceLoaderRegisterModules": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"SpecialPageBeforeExecute": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"CampaignEventsGetPolicyMessageForRegistration": {
-			"handler": "WikimediaMessagesCampaignEventsHooks"
-		},
-		"CampaignEventsGetPolicyMessageForRegistrationForm": {
-			"handler": "WikimediaMessagesCampaignEventsHooks"
-		},
-		"SkinTemplateNavigation::Universal": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"SidebarBeforeOutput": {
-			"handler": "WikimediaMessagesHooks"
-		},
-		"SkinBuildSidebar": {
-			"handler": "WikimediaMessagesHooks"
-		}
-	},
-	"config": {
-		"WikimediaStylesSkins": {
-			"value": [
-				"vector-2022",
-				"minerva"
-			],
-			"description": "Define skins that should get Wikimedia styles. This currently corresponds to skins that support the night (dark mode) theme."
-		},
-		"WikimediaMessagesLicensing": {
-			"value": "standard",
-			"description": "Style of licensing messages to display, one of 'standard', 'commons', 'mediawiki', 'wikidata', 'wikinews', 'wikifunctions'"
-		},
-		"WikimediaMessagesAnonDonateLink": {
-			"value": false,
-			"description": "Move the donate link for anonymous users from the menu sidebar to login/account creation area"
-		},
-		"WikimediaMessagesHasLiquidThreadsLogs": {
-			"value": false,
-			"description": "Whether a wiki has logs from the LiquidThreads extension. Used to determine if the LiquidThreads log type should be added by WikimediaMessages if that extension is undeployed"
-		}
-	},
-	"attributes": {
-		"Echo": {
-			"NotificationCategories": {
-				"boardelection": {
-					"title": "wikimedia-boardelection-echo-category-title",
-					"priority": 2,
-					"no-dismiss": [
-						"all"
-					]
-				},
-				"2fa-warning": {
-					"title": "wikimedia-2fa-echo-category-title",
-					"priority": 1,
-					"no-dismiss": [
-						"all"
-					]
-				}
-			},
-			"Notifications": {
-				"boardelection2025": {
-					"category": "boardelection",
-					"group": "neutral",
-					"section": "message",
-					"presentation-model": "MediaWiki\\Extension\\WikimediaMessages\\Notifications\\BoardElection2025PresentationModel"
-				},
-				"2fa-warning": {
-					"category": "2fa-warning",
-					"group": "interactive",
-					"section": "alert",
-					"presentation-model": "MediaWiki\\Extension\\WikimediaMessages\\Notifications\\TwoFactorAuthWarningPresentationModel"
-				}
-			},
-			"NotificationIcons": {
-				"boardelection": {
-					"path": {
-						"ltr": "WikimediaMessages/modules/Wikimedia-logo_black.svg",
-						"rtl": "WikimediaMessages/modules/Wikimedia-logo_black.svg"
-					}
-				},
-				"key-warning": {
-					"path": {
-						"ltr": "WikimediaMessages/modules/icon_key.svg",
-						"rtl": "WikimediaMessages/modules/icon_key-rtl.svg"
-					}
-				},
-				"info": {
-					"path": {
-						"ltr": "WikimediaMessages/modules/icon_info.svg",
-						"rtl": "WikimediaMessages/modules/icon_info.svg"
-					}
-				}
-			}
-		}
-	},
+	"RawHtmlMessages": [
+		"copyright",
+		"tos-notice",
+		"trademark-notice"
+	],
 	"manifest_version": 2
 }

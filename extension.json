@@ -25,5 +25,11 @@
 		"tos-notice",
 		"trademark-notice"
 	],
+	"AutoloadClasses": {
+		"LfcwikiMessages\\Hooks": "includes/Hooks.php"
+	},
+	"Hooks": {
+		"SkinTemplateNavigation::Universal": "LfcwikiMessages\\Hooks::onSkinTemplateNavigationUniversal"
+	},
 	"manifest_version": 2
 }

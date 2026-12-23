@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"04fromLF"
+		]
+	},
+	"tooltip-ca-view": "Tooltip for the \"view\" tab. Shown when the page is not already the current view, such as on the edit page of a category that does not exist yet.\n\nThe button label itself is {{msg-mw|view-view}}; this tooltip must say more than the label so it does not merely repeat it."
+}

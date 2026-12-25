@@ -18,7 +18,8 @@
 		"lfcwikiMessages": [
 			"i18n/licensetexts",
 			"i18n/cclicensetexts",
-			"i18n/messages"
+			"i18n/messages",
+			"i18n/usergroups"
 		]
 	},
 	"RawHtmlMessages": [

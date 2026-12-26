@@ -6,8 +6,6 @@
 	},
 	"group-autopatrolled": "優質編輯者",
 	"group-autopatrolled-member": "優質編輯者",
-	"group-bureaucrat": "行政委員",
-	"group-bureaucrat-member": "行政委員",
 	"group-confirmed": "確認用戶",
 	"group-confirmed-member": "確認用戶",
 	"group-importer": "導入者",
@@ -19,7 +17,5 @@
 	"group-senioreditor": "資深編輯師",
 	"group-senioreditor-member": "資深編輯師",
 	"group-templateeditor": "模板編輯員",
-	"group-templateeditor-member": "模板編輯員",
-	"group-user": "註冊用戶",
-	"group-user-member": "註冊用戶"
+	"group-templateeditor-member": "模板編輯員"
 }

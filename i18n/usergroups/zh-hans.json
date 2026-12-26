@@ -7,9 +7,6 @@
 	"group-autopatrolled": "优质编辑者",
 	"group-autopatrolled-member": "优质编辑者",
 	"grouppage-autopatrolled": "{{ns:project}}:优质编辑者",
-	"group-bureaucrat": "行政委员",
-	"group-bureaucrat-member": "行政委员",
-	"grouppage-bureaucrat": "{{ns:project}}:行政委员",
 	"group-confirmed": "确认用户",
 	"group-confirmed-member": "确认用户",
 	"grouppage-confirmed": "{{ns:project}}:确认用户",
@@ -27,8 +24,5 @@
 	"grouppage-senioreditor": "{{ns:project}}:资深编辑师",
 	"group-templateeditor": "模板编辑员",
 	"group-templateeditor-member": "模板编辑员",
-	"grouppage-templateeditor": "{{ns:project}}:模板编辑员",
-	"group-user": "注册用户",
-	"group-user-member": "注册用户",
-	"grouppage-user": "{{ns:project}}:注册用户"
+	"grouppage-templateeditor": "{{ns:project}}:模板编辑员"
 }

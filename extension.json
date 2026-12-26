@@ -31,7 +31,8 @@
 		"LfcwikiMessages\\Hooks": "includes/Hooks.php"
 	},
 	"Hooks": {
-		"SkinTemplateNavigation::Universal": "LfcwikiMessages\\Hooks::onSkinTemplateNavigationUniversal"
+		"SkinTemplateNavigation::Universal": "LfcwikiMessages\\Hooks::onSkinTemplateNavigationUniversal",
+		"MessagesPreLoad": "LfcwikiMessages\\Hooks::onMessagesPreLoad"
 	},
 	"manifest_version": 2
 }
